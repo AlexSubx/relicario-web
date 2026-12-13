@@ -16,12 +16,12 @@
     </header>
 
     <h1>Política de privacidad</h1>
-    <p class="muted">Última actualización: 20 de noviembre de 2026</p>
+    <p class="muted">Última actualización: 13 de diciembre de 2026</p>
 
-    <p>Relicario es una aplicación que funciona en tu propio dispositivo. Esta página explica qué datos maneja y qué hace con ellos.</p>
+    <p>Relicario es una aplicación que funciona en tu propio dispositivo. Esta página explica qué datos maneja, dónde van y cómo borrarlos. Todo lo que no sea guardar en tu dispositivo es opcional: si no conectas nada, tus datos no salen de él.</p>
 
     <h2>Datos que guarda la aplicación</h2>
-    <p>Todo lo que registras en Relicario (obras, registros, notas, reseñas, listas, portadas y ajustes) se guarda como archivos en tu dispositivo, en la carpeta de datos de la aplicación (puedes verla en <i>Ajustes</i>). Relicario no tiene servidores propios y no envía tu contenido a nadie.</p>
+    <p>Todo lo que registras en Relicario (obras, registros, notas, reseñas, listas, portadas y ajustes) se guarda como archivos en tu dispositivo, en la carpeta de datos de la aplicación (puedes verla en <i>Ajustes → Datos</i>). Allí también se guardan cada semana copias automáticas de tus perfiles y, si algo falla, un registro de errores. Ese registro no se envía a nadie: solo sale de tu dispositivo si tú lo compartes al reportar un fallo.</p>
 
     <h2>Sincronización con Google Drive (opcional)</h2>
     <p>Si decides conectar tu cuenta de Google, Relicario solicita un único permiso:</p>
@@ -33,21 +33,46 @@
       <li>Con ese permiso, Relicario solo puede acceder a una <b>carpeta oculta reservada para la aplicación</b> dentro de tu Google Drive. No puede ver, leer ni modificar ningún otro archivo de tu Drive.</li>
       <li>En esa carpeta guarda una copia de tus perfiles de Relicario, únicamente para mantenerlos sincronizados entre tus dispositivos.</li>
       <li>La aplicación consulta también la dirección de correo de la cuenta conectada, solo para mostrarte en la propia aplicación con qué cuenta estás sincronizando.</li>
-      <li>Los datos viajan directamente entre tu dispositivo y Google. No pasan por ningún otro servidor ni se comparten, venden o ceden a terceros.</li>
+      <li>La copia viaja directamente entre tu dispositivo y Google. No pasa por ningún otro servidor ni se comparte, vende o cede a terceros.</li>
       <li>El permiso de acceso se guarda cifrado en tu dispositivo, protegido con tu usuario.</li>
     </ul>
     <p>El uso que hace Relicario de la información recibida de las APIs de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
+    <h2>Cuenta de Relicario y sección Social (opcional)</h2>
+    <p>Si creas una cuenta de Relicario para seguir a otras personas, se usa un servidor propio de Relicario, alojado en Cloudflare. Para entrar, la aplicación le muestra el permiso de Google ya concedido; el servidor comprueba con Google quién eres y no guarda ese permiso. En el servidor se guarda:</p>
+    <ul>
+      <li>Un identificador interno de tu cuenta de Google (no tu correo), tu nombre de usuario, tu nombre visible, si tu perfil es público o privado, y la foto y el banner que elijas.</li>
+      <li>Una copia de tu biblioteca (tus obras, registros, notas y reseñas, sin imágenes), para que la vean quienes te siguen.</li>
+      <li>Tu actividad reciente (qué terminaste, empezaste, dejaste o apuntaste, con su nota y su fecha), las personas que sigues y bloqueas, tus reacciones y comentarios, las denuncias que hagas y tus avisos.</li>
+      <li>Una huella cifrada de tu sesión, que caduca tras 180 días sin usarla. Relicario no guarda tu dirección IP. Cloudflare, como proveedor, conserva registros técnicos de las peticiones durante unos pocos días para que el servicio funcione y se pueda proteger.</li>
+    </ul>
+    <p><b>Quién ve qué:</b> tu biblioteca y tu actividad las ven las personas que te siguen y a las que has aceptado, o cualquiera con cuenta si tu perfil es público, salvo quienes hayas bloqueado. Tu nombre de usuario, tu nombre visible, tu foto y tu banner los puede ver cualquiera con cuenta. Los comentarios los ve quien pueda ver la actividad en la que se escriben.</p>
+    <p><b>Moderación:</b> el responsable de Relicario puede ver los comentarios denunciados, borrar comentarios y cerrar cuentas que incumplan las <a href="condiciones.html">condiciones de uso</a>. De una cuenta expulsada se guarda solo su identificador de Google, para que no pueda volver a entrar.</p>
+    <p>Puedes <b>borrar tu cuenta</b> cuando quieras desde la propia aplicación (Social → tu cuenta → Borrar cuenta). Se borra todo lo anterior del servidor: perfil, imágenes, biblioteca, actividad, seguimientos, reacciones, comentarios, denuncias y avisos. Tus datos en tu dispositivo y en tu Drive no se tocan.</p>
+
+    <h2>Otros servicios con los que se conecta</h2>
+    <ul>
+      <li><b>Datos de las obras:</b> al buscar una obra, el título que escribes se envía a AniList, Open Library, TMDB o IGDB para traer su ficha y su portada. Las búsquedas de TMDB e IGDB pasan por el servidor de Relicario, sin datos tuyos. Las portadas se descargan de esos mismos servicios.</li>
+      <li><b>AniList (opcional):</b> si conectas tu cuenta, Relicario envía a tu lista de AniList los cambios de tus anime y manga. El permiso se guarda cifrado en tu dispositivo, y puedes pausar el envío o desconectar en <i>Ajustes → Cuentas</i>.</li>
+      <li><b>Steam (opcional):</b> si pones tu clave de Steam, se usa desde tu dispositivo para leer tus juegos y logros.</li>
+      <li><b>Actualizaciones:</b> la aplicación consulta en GitHub si hay una versión nueva.</li>
+    </ul>
+    <p>Cada uno de estos servicios recibe la petición desde tu dispositivo (y con ella tu dirección IP) y tiene su propia política de privacidad.</p>
+
     <h2>Cómo retirar el acceso o borrar los datos</h2>
     <ul>
-      <li>En Relicario, <b>Ajustes → Sincronización con Google Drive → Desconectar</b> retira el permiso en ese dispositivo.</li>
+      <li>En Relicario, <b>Ajustes → Cuentas → Desconectar</b> retira el permiso de Google o de AniList en ese dispositivo.</li>
       <li>También puedes retirarlo en cualquier momento desde <a href="https://myaccount.google.com/permissions" rel="noopener">la página de permisos de tu cuenta de Google</a>.</li>
       <li>Para borrar la copia guardada en Drive, ve a Google Drive → Configuración → Gestionar aplicaciones → Relicario → «Eliminar datos de aplicación ocultos».</li>
+      <li>Tu cuenta de Relicario y lo que guarda el servidor se borran con <b>Borrar cuenta</b>, como se explica arriba.</li>
       <li>Los datos de tu dispositivo puedes borrarlos eliminando la carpeta de datos de la aplicación o desinstalándola.</li>
     </ul>
 
     <h2>Analítica y cookies</h2>
-    <p>Relicario no usa analítica, publicidad ni rastreo de ningún tipo.</p>
+    <p>Relicario no usa analítica, publicidad ni rastreo de ningún tipo, y no vende ni cede tus datos a nadie.</p>
+
+    <h2>Contacto</h2>
+    <p>Para cualquier duda sobre tus datos, o para reportar un fallo, abre una incidencia en <a href="https://github.com/AlexSubx/Relicario-descargas/issues" rel="noopener">la página de Relicario en GitHub</a>.</p>
 
     <h2>Cambios en esta política</h2>
     <p>Si esta política cambia, se actualizará en esta misma página, con su fecha de actualización.</p>
